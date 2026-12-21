@@ -80,3 +80,786 @@
     .ribbon-bar span {
       color: var(--gold-light);
       font-weight: 600;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 253, 249, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .brand em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: var(--navy);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.35rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-blue {
+      background: var(--french-blue);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(79, 112, 148, 0.22);
+    }
+
+    .btn-blue:hover {
+      background: var(--french-blue-deep);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #fff;
+    }
+
+    .btn-gold:hover {
+      background: #a3792e;
+    }
+
+    .btn-lace {
+      background: var(--surface);
+      border-color: var(--champagne);
+      color: var(--navy);
+      box-shadow: inset 0 0 0 1px rgba(189, 144, 61, 0.25);
+    }
+
+    .btn-lace:hover {
+      border-color: var(--navy);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.45rem 0.72rem;
+      font-size: 1.1rem;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* Hero Coquette Medallion */
+    .hero {
+      padding: 4.2rem 0 3.6rem;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.8rem;
+      align-items: center;
+    }
+
+    .coquette-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--surface);
+      border: 1px solid var(--champagne);
+      color: var(--french-blue-deep);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.8rem, 5vw, 4.45rem);
+      line-height: 1.04;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 1.1rem;
+    }
+
+    h1 .script {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--french-blue-deep);
+      display: block;
+      font-size: 0.86em;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 50ch;
+      margin-bottom: 1.85rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    /* Bingkai oval / medallion coquette di Hero */
+    .medallion-wrap {
+      background: var(--surface);
+      border: 2px solid var(--champagne);
+      border-radius: 32px;
+      padding: 1.6rem;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .medallion-frame {
+      border-radius: 999px 999px 180px 180px;
+      border: 2px dashed var(--gold);
+      padding: 10px;
+      background: linear-gradient(180deg, var(--french-blue-soft) 0%, var(--ivory) 65%, var(--champagne) 100%);
+    }
+
+    .medallion-inner {
+      border-radius: 999px 999px 172px 172px;
+      border: 1px solid var(--border);
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(110, 144, 181, 0.2) 0px,
+        rgba(110, 144, 181, 0.2) 18px,
+        rgba(255, 253, 249, 0.9) 18px,
+        rgba(255, 253, 249, 0.9) 36px
+      );
+      min-height: 390px;
+      padding: 2rem 1.6rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 0.7rem;
+    }
+
+    .bow-svg {
+      width: 68px;
+      height: 36px;
+      color: var(--french-blue);
+    }
+
+    .medallion-eyebrow {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .medallion-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2rem;
+      line-height: 1.1;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .medallion-sub {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 26ch;
+    }
+
+    .medallion-pill {
+      margin-top: 0.35rem;
+      background: var(--navy);
+      color: var(--ivory);
+      font-size: 0.76rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+    }
+
+    /* Section & Lace Divider */
+    section {
+      padding: 4rem 0;
+    }
+
+    .lace-divider {
+      height: 14px;
+      margin: 0 auto 2.2rem;
+      width: min(520px, 85%);
+      background-image: radial-gradient(circle at 7px 7px, var(--champagne) 5px, transparent 5.5px);
+      background-size: 14px 14px;
+      opacity: 0.9;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 1.8rem;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 48ch;
+      margin: 0.5rem auto 0;
+    }
+
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.15rem, 3.6vw, 2.95rem);
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    h2 em {
+      font-style: italic;
+      color: var(--french-blue-deep);
+    }
+
+    /* Filter Tabs */
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .filter-btn {
+      padding: 0.52rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--french-blue);
+      color: #fff;
+      border-color: var(--french-blue);
+    }
+
+    /* Diorama Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.65rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 0.85rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card-frame {
+      border-radius: 16px;
+      border: 1.5px dashed var(--gold);
+      padding: 0.85rem;
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .card-badge {
+      align-self: flex-start;
+      background: var(--surface);
+      color: var(--navy);
+      border: 1px solid var(--champagne);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .card-motif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: rgba(255, 253, 249, 0.88);
+      padding: 0.25rem 0.7rem;
+      border-radius: 10px;
+      align-self: flex-end;
+    }
+
+    .card-body {
+      padding: 0.25rem 0.45rem 0.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.6rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .card-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .price {
+      font-weight: 600;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--french-blue-deep);
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.15rem;
+      flex: 1;
+    }
+
+    /* Storybook & Custom Commission */
+    .storybook-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 2.4rem;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.4rem;
+      align-items: start;
+    }
+
+    .storybook-box p {
+      color: var(--muted);
+      margin-top: 0.7rem;
+    }
+
+    .notes-list {
+      list-style: none;
+      margin-top: 1.2rem;
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+
+    .notes-list li::before {
+      content: " bows & felt · ";
+      content: "♡ ";
+      color: var(--french-blue);
+      font-weight: 700;
+    }
+
+    .form-card {
+      background: var(--ivory);
+      border: 1.5px dashed var(--champagne);
+      border-radius: 20px;
+      padding: 1.6rem;
+    }
+
+    .form-card h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.75rem;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .form-grid input,
+    .form-grid select,
+    .form-grid textarea {
+      width: 100%;
+      padding: 0.72rem 0.95rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--navy);
+      font-size: 0.9rem;
+    }
+
+    .status-msg {
+      margin-top: 0.65rem;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--french-blue-deep);
+      min-height: 1.2em;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: var(--ivory);
+      padding: 2.3rem 0;
+      margin-top: 2rem;
+      border-top: 3px solid var(--gold);
+    }
+
+    .footer-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-wrap span:last-child {
+      color: var(--champagne);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.1rem;
+    }
+
+    /* Bag Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 39, 66, 0.48);
+      display: none;
+      justify-content: flex-end;
+      z-index: 60;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer {
+      width: min(400px, 100%);
+      background: var(--surface);
+      height: 100%;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 2px solid var(--gold);
+    }
+
+    .drawer h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.7rem;
+      color: var(--navy);
+    }
+
+    .drawer-items {
+      flex: 1;
+      overflow-y: auto;
+      margin: 1.2rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .grid,
+      .storybook-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 2.8rem;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 1.25rem;
+        gap: 1rem;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon-bar">
+    ✦ <span>Millie &amp; Co.</span> — Little Felt Doll Shadowboxes &amp; Sweet Storybook Keepsakes ✦
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">Millie <em>&amp;</em> Co.</a>
+      <nav id="mobileNav">
+        <a href="#catalog">Little Boxes</a>
+        <a href="#storybook">Our Story</a>
+        <a href="#custom">Custom Request</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-lace" id="openCartBtn" type="button">
+          ♡ Bag (<span id="cartCount">0</span>)
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <div class="coquette-tag">♡ Hand-Stitched Felt &bull; Ribbon &amp; Gold</div>
+        <h1>
+          Sweet little worlds
+          <span class="script">romanticising quiet days in felt.</span>
+        </h1>
+        <p>
+          Diorama shadowbox boneka felt buatan tangan dari Millie &amp; Co.—dihiasi pita
+          French blue, renda lembut, dan detail emas hangat untuk meja belajar, rak buku,
+          atau kado spesial.
+        </p>
+        <div class="hero-cta">
+          <a href="#catalog" class="btn btn-blue">Lihat Koleksi</a>
+          <a href="#custom" class="btn btn-gold">Pesan Custom</a>
+        </div>
+      </div>
+
+      <div class="medallion-wrap">
+        <div class="medallion-frame">
+          <div class="medallion-inner">
+            <!-- Ilustrasi pita coquette sederhana -->
+            <svg class="bow-svg" viewBox="0 0 80 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M40 21C31 11 14 7 8 15C3 22 14 31 35 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M40 21C49 11 66 7 72 15C77 22 66 31 45 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M36 24L22 39M44 24L58 39" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="40" cy="21" r="4" fill="#bd903d"/>
+            </svg>
+            <span class="medallion-eyebrow">Dear Dolly Edition</span>
+            <div class="medallion-title">Le Petit Parlor</div>
+            <p class="medallion-sub">Boneka kelinci &amp; kucing felt dalam bingkai renda biru-gading</p>
+            <span class="medallion-pill">Ready &amp; Custom Shadowbox</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="container">
+      <div class="lace-divider" aria-hidden="true"></div>
+      <div class="section-head">
+        <h2>Curated <em>Shadowbox</em> Scenes</h2>
+        <p>Setiap adegan disusun berlapis agar terasa hidup seperti halaman buku dongeng yang terbuka.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filter koleksi diorama">
+        <button class="filter-btn active" data-filter="all" type="button">Semua</button>
+        <button class="filter-btn" data-filter="tea" type="button">Tea Party &amp; Parlor</button>
+        <button class="filter-btn" data-filter="bunny" type="button">Bunny &amp; Ribbon</button>
+        <button class="filter-btn" data-filter="keepsake" type="button">Keepsake</button>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section id="storybook" class="container">
+      <div class="lace-divider" aria-hidden="true"></div>
+      <div class="storybook-box" id="custom">
+        <div>
+          <span class="coquette-tag">✦ Tentang Millie &amp; Co.</span>
+          <h2>Dibuat perlahan dengan <em>hati &amp; benang</em>.</h2>
+          <p>
+            Terinspirasi dari ilustrasi *storybook* klasik, pita satin lembut, dan sudut kamar
+            yang tenang—setiap diorama boneka felt dibuat dalam jumlah terbatas agar detail
+            kecilnya tetap terjaga.
+          </p>
+          <ul class="notes-list">
+            <li>Boneka felt dijahit tangan dengan aksen pita &amp; kancing kecil</li>
+            <li>Bingkai kedalaman shadowbox dengan sentuhan emas &amp; biru lembut</li>
+            <li>Cocok untuk hadiah ulang tahun, anniversary, atau dekorasi sudut favorit</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <span class="coquette-tag">♡ Custom Diorama</span>
+          <h3>Request Adeganmu</h3>
+          <p style="font-size:0.88rem;color:var(--muted);">
+            Ceritakan karakter boneka, warna pita, atau nuansa ruangan yang kamu inginkan.
+          </p>
+          <form class="form-grid" id="customForm">
+            <input type="text" id="reqName" placeholder="Nama kamu" required />
+            <input type="email" id="reqEmail" placeholder="Email atau kontak" required />
+            <select id="reqFrame" aria-label="Ukuran bingkai">
+              <option value="6x8 inch">6&Prime; &times; 8&Prime; — Petite Sweet Box</option>
+              <option value="8x10 inch" selected>8&Prime; &times; 10&Prime; — Classic Storybook Box</option>
+              <option value="11x14 inch">11&Prime; &times; 14&Prime; — Grand Keepsake Box</option>
+            </select>
+            <textarea id="reqNotes" rows="3" placeholder="Contoh: boneka kucing pita biru, meja teh, dan detail bunga emas..." required></textarea>
+            <button class="btn btn-blue" type="submit">Kirim Catatan Custom</button>
+          </form>
+          <div class="status-msg" id="reqStatus"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <span>&copy; <span id="year"></span> Millie &amp; Co. Felt Doll Shadowbox Dioramas.</span>
+      <span>Champagne &bull; Ivory &bull; French Blue &bull; Gold &bull; Navy</span>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartDrawer" aria-hidden="true">
+    <aside class="drawer">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h3>♡ Your Bag</h3>
+          <button class="btn btn-lace" id="closeCartBtn" type="button">Tutup</button>
+        </div>
+        <div class="drawer-items" id="cartItems"></div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;font-weight:600;margin-bottom:1rem;color:var(--navy);">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <button class="btn btn-gold" id="checkoutBtn" type="button" style="width:100%;">
+          Lanjut Checkout
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const items = [
+      {
+        id: 1,
+        name: "Secret Tea Party Box",
+        category: "tea",
+        price: 115.00,
+        meta: "8\" × 10\" · Felt Doll & Mini Table",
+        badge: "Tea Party",
+        motif: "Tea & Bows",
+        bg: "repeating-linear-gradient(90deg, rgba(110,144,181,0.25) 0 16px, rgba(248,244,236,0.95) 16px 32px)"
+        ,desc: "Adegan boneka felt menikmati jam teh sore dengan aksen pita biru dan bingkai emas."
+      },
+      {
+        id: 2,
+        name: "Dear Dolly Bunny Pocket",
+        category: "bunny",
+        price: 108.00,
+        meta: "8\" × 10\" · Felt Bunny & Lace Trim",
+        badge: "Bunny & Ribbon",
+        motif: "Little Bunny",
+        bg: "linear-gradient(180deg, #dce8f3 0%, #f8f4ec 58%, #dec5a5 100%)",
+        desc: "Boneka kelinci felt berpita lembut dengan nuansa gading, biru Prancis, dan detail bunga."
+      },
+      {
+        id: 3,
+        name: "Softest Chapter Keepsake",
+        category: "keepsake",
+        price: 135.00,
+        meta: "11\" × 14\" · Layered Storybook",
+        badge: "Keepsake",
+        motif: "Storybook",
+        bg: "linear-gradient(160deg, #f8f4ec 0%, #dec5a5 55%, #6e90b5 100%)",
+        desc: "Shadowbox edisi spesial untuk mengabadikan momen manis dengan sentuhan emas dan navy."
+      },
+      {
+        id: 4,
+        name: "Blue Ribbon Vanity",
+        category: "tea",
+        price: 112.00,
+        meta: "8\" × 10\" · Mini Mirror & Felt",
+        badge: "Tea Party",
+        motif: "Ribbon Room",
+        bg: "linear-gradient(180deg, #dce8f3 0%, #f8f4ec 62%, #e5c482 100%)",
+        desc: "Sudut meja rias mini bergaya coquette dengan boneka felt dan hiasan pita mungil."
+      },
+      {
+        id: 5,
+        name: "Whisker & Key Vignette",
+        category: "bunny

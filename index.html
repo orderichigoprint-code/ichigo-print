@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Millie &amp; Co. — Felt Doll Shadowbox Dioramas</title>
+  <title>Millie &amp; Co. — Handmade Felt Doll Shadowbox Dioramas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -40,7 +40,6 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink);
       line-height: 1.65;
-      /* Latar belakang garis vertikal coquette lembut (Ivory & French Blue) */
       background-color: var(--bg);
       background-image: repeating-linear-gradient(
         90deg,
@@ -66,7 +65,7 @@
       margin: 0 auto;
     }
 
-    /* Pita pengumuman atas */
+    /* Top ribbon bar */
     .ribbon-bar {
       background: var(--navy);
       color: var(--ivory);
@@ -118,7 +117,7 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 1.8rem;
+      gap: 1.7rem;
       font-size: 0.94rem;
       font-weight: 500;
       color: var(--muted);
@@ -131,7 +130,18 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 0.7rem;
+      gap: 0.65rem;
+    }
+
+    .currency-select {
+      padding: 0.55rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--champagne);
+      background: var(--surface);
+      color: var(--navy);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
     }
 
     .btn {
@@ -190,7 +200,7 @@
       cursor: pointer;
     }
 
-    /* Hero Coquette Medallion */
+    /* Hero */
     .hero {
       padding: 4.2rem 0 3.6rem;
       display: grid;
@@ -234,7 +244,7 @@
     .hero p {
       color: var(--muted);
       font-size: 1.02rem;
-      max-width: 50ch;
+      max-width: 52ch;
       margin-bottom: 1.85rem;
     }
 
@@ -244,14 +254,13 @@
       gap: 0.85rem;
     }
 
-    /* Bingkai oval / medallion coquette di Hero */
+    /* Medallion preview */
     .medallion-wrap {
       background: var(--surface);
       border: 2px solid var(--champagne);
       border-radius: 32px;
       padding: 1.6rem;
       box-shadow: var(--shadow);
-      position: relative;
     }
 
     .medallion-frame {
@@ -308,7 +317,7 @@
       font-style: italic;
       font-size: 1.2rem;
       color: var(--muted);
-      max-width: 26ch;
+      max-width: 28ch;
     }
 
     .medallion-pill {
@@ -321,7 +330,7 @@
       border: 1px solid var(--gold);
     }
 
-    /* Section & Lace Divider */
+    /* Sections & Lace Divider */
     section {
       padding: 4rem 0;
     }
@@ -342,7 +351,7 @@
 
     .section-head p {
       color: var(--muted);
-      max-width: 48ch;
+      max-width: 50ch;
       margin: 0.5rem auto 0;
     }
 
@@ -513,7 +522,6 @@
     }
 
     .notes-list li::before {
-      content: " bows & felt · ";
       content: "♡ ";
       color: var(--french-blue);
       font-weight: 700;
@@ -669,7 +677,7 @@
 </head>
 <body>
   <div class="ribbon-bar">
-    ✦ <span>Millie &amp; Co.</span> — Little Felt Doll Shadowboxes &amp; Sweet Storybook Keepsakes ✦
+    ✦ <span>Millie &amp; Co.</span> — Handmade Felt Doll Shadowboxes &bull; Fine Stitches, Laces &amp; Ribbon ✦
   </div>
 
   <header>
@@ -677,14 +685,19 @@
       <a href="#" class="brand">Millie <em>&amp;</em> Co.</a>
       <nav id="mobileNav">
         <a href="#catalog">Little Boxes</a>
-        <a href="#storybook">Our Story</a>
+        <a href="#storybook">Handmade Craft</a>
         <a href="#custom">Custom Request</a>
       </nav>
       <div class="nav-actions">
+        <select class="currency-select" id="currencySelect" aria-label="Select currency">
+          <option value="USD" selected>USD ($)</option>
+          <option value="MYR">MYR (RM)</option>
+          <option value="AED">AED (AED)</option>
+        </select>
         <button class="btn btn-lace" id="openCartBtn" type="button">
           ♡ Bag (<span id="cartCount">0</span>)
         </button>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu">☰</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">☰</button>
       </div>
     </div>
   </header>
@@ -692,36 +705,35 @@
   <main>
     <section class="hero container">
       <div>
-        <div class="coquette-tag">♡ Hand-Stitched Felt &bull; Ribbon &amp; Gold</div>
+        <div class="coquette-tag">♡ Handmade Felt &bull; Stitches, Laces &amp; Ribbon</div>
         <h1>
           Sweet little worlds
-          <span class="script">romanticising quiet days in felt.</span>
+          <span class="script">hand-stitched in felt, lace &amp; ribbon.</span>
         </h1>
         <p>
-          Diorama shadowbox boneka felt buatan tangan dari Millie &amp; Co.—dihiasi pita
-          French blue, renda lembut, dan detail emas hangat untuk meja belajar, rak buku,
-          atau kado spesial.
+          Handmade shadowbox dioramas by Millie &amp; Co.—crafted with soft felt dolls,
+          delicate hand stitches, scalloped laces, and satin ribbons for cozy shelves,
+          vanities, and keepsake gifting.
         </p>
         <div class="hero-cta">
-          <a href="#catalog" class="btn btn-blue">Lihat Koleksi</a>
-          <a href="#custom" class="btn btn-gold">Pesan Custom</a>
+          <a href="#catalog" class="btn btn-blue">Explore Collection</a>
+          <a href="#custom" class="btn btn-gold">Custom Diorama</a>
         </div>
       </div>
 
       <div class="medallion-wrap">
         <div class="medallion-frame">
           <div class="medallion-inner">
-            <!-- Ilustrasi pita coquette sederhana -->
             <svg class="bow-svg" viewBox="0 0 80 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path d="M40 21C31 11 14 7 8 15C3 22 14 31 35 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
               <path d="M40 21C49 11 66 7 72 15C77 22 66 31 45 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
               <path d="M36 24L22 39M44 24L58 39" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
               <circle cx="40" cy="21" r="4" fill="#bd903d"/>
             </svg>
-            <span class="medallion-eyebrow">Dear Dolly Edition</span>
+            <span class="medallion-eyebrow">Handmade Felt Edition</span>
             <div class="medallion-title">Le Petit Parlor</div>
-            <p class="medallion-sub">Boneka kelinci &amp; kucing felt dalam bingkai renda biru-gading</p>
-            <span class="medallion-pill">Ready &amp; Custom Shadowbox</span>
+            <p class="medallion-sub">Hand-stitched felt doll, delicate laces &amp; tied ribbon accents</p>
+            <span class="medallion-pill">Stitched by Hand &bull; Made with Care</span>
           </div>
         </div>
       </div>
@@ -730,15 +742,15 @@
     <section id="catalog" class="container">
       <div class="lace-divider" aria-hidden="true"></div>
       <div class="section-head">
-        <h2>Curated <em>Shadowbox</em> Scenes</h2>
-        <p>Setiap adegan disusun berlapis agar terasa hidup seperti halaman buku dongeng yang terbuka.</p>
+        <h2>Handmade <em>Shadowbox</em> Scenes</h2>
+        <p>Every diorama is handmade with layered felt, fine stitches, trims of lace, and tied ribbons.</p>
       </div>
 
-      <div class="filters" role="tablist" aria-label="Filter koleksi diorama">
-        <button class="filter-btn active" data-filter="all" type="button">Semua</button>
+      <div class="filters" role="tablist" aria-label="Filter shadowbox dioramas">
+        <button class="filter-btn active" data-filter="all" type="button">All Scenes</button>
         <button class="filter-btn" data-filter="tea" type="button">Tea Party &amp; Parlor</button>
         <button class="filter-btn" data-filter="bunny" type="button">Bunny &amp; Ribbon</button>
-        <button class="filter-btn" data-filter="keepsake" type="button">Keepsake</button>
+        <button class="filter-btn" data-filter="keepsake" type="button">Lace Keepsakes</button>
       </div>
 
       <div class="grid" id="productGrid"></div>
@@ -748,36 +760,36 @@
       <div class="lace-divider" aria-hidden="true"></div>
       <div class="storybook-box" id="custom">
         <div>
-          <span class="coquette-tag">✦ Tentang Millie &amp; Co.</span>
-          <h2>Dibuat perlahan dengan <em>hati &amp; benang</em>.</h2>
+          <span class="coquette-tag">✦ Handmade Details</span>
+          <h2>Crafted slowly with <em>felt, stitches, laces &amp; ribbon</em>.</h2>
           <p>
-            Terinspirasi dari ilustrasi *storybook* klasik, pita satin lembut, dan sudut kamar
-            yang tenang—setiap diorama boneka felt dibuat dalam jumlah terbatas agar detail
-            kecilnya tetap terjaga.
+            Every Millie &amp; Co. shadowbox begins as a handmade miniature scene—shaping soft
+            felt figures, sewing tiny stitches, layering delicate lace borders, and tying
+            sweet ribbons by hand.
           </p>
           <ul class="notes-list">
-            <li>Boneka felt dijahit tangan dengan aksen pita &amp; kancing kecil</li>
-            <li>Bingkai kedalaman shadowbox dengan sentuhan emas &amp; biru lembut</li>
-            <li>Cocok untuk hadiah ulang tahun, anniversary, atau dekorasi sudut favorit</li>
+            <li>Handmade felt dolls finished with fine embroidery and hand stitches</li>
+            <li>Delicate laces and satin ribbons layered along frames, curtains, and trims</li>
+            <li>Custom shadowboxes tailored to your doll outfit, ribbon shades, and story</li>
           </ul>
         </div>
 
         <div class="form-card">
-          <span class="coquette-tag">♡ Custom Diorama</span>
-          <h3>Request Adeganmu</h3>
+          <span class="coquette-tag">♡ Bespoke Request</span>
+          <h3>Request a Custom Diorama</h3>
           <p style="font-size:0.88rem;color:var(--muted);">
-            Ceritakan karakter boneka, warna pita, atau nuansa ruangan yang kamu inginkan.
+            Share your preferred felt colors, stitches, laces, or ribbon details.
           </p>
           <form class="form-grid" id="customForm">
-            <input type="text" id="reqName" placeholder="Nama kamu" required />
-            <input type="email" id="reqEmail" placeholder="Email atau kontak" required />
-            <select id="reqFrame" aria-label="Ukuran bingkai">
+            <input type="text" id="reqName" placeholder="Your name" required />
+            <input type="email" id="reqEmail" placeholder="Email address" required />
+            <select id="reqFrame" aria-label="Shadowbox size">
               <option value="6x8 inch">6&Prime; &times; 8&Prime; — Petite Sweet Box</option>
               <option value="8x10 inch" selected>8&Prime; &times; 10&Prime; — Classic Storybook Box</option>
               <option value="11x14 inch">11&Prime; &times; 14&Prime; — Grand Keepsake Box</option>
             </select>
-            <textarea id="reqNotes" rows="3" placeholder="Contoh: boneka kucing pita biru, meja teh, dan detail bunga emas..." required></textarea>
-            <button class="btn btn-blue" type="submit">Kirim Catatan Custom</button>
+            <textarea id="reqNotes" rows="3" placeholder="Describe the handmade felt doll, stitches, laces, and ribbon colors..." required></textarea>
+            <button class="btn btn-blue" type="submit">Send Custom Request</button>
           </form>
           <div class="status-msg" id="reqStatus"></div>
         </div>
@@ -787,8 +799,8 @@
 
   <footer>
     <div class="container footer-wrap">
-      <span>&copy; <span id="year"></span> Millie &amp; Co. Felt Doll Shadowbox Dioramas.</span>
-      <span>Champagne &bull; Ivory &bull; French Blue &bull; Gold &bull; Navy</span>
+      <span>&copy; <span id="year"></span> Millie &amp; Co. Handmade Felt Doll Shadowbox Dioramas.</span>
+      <span>Handmade Felt &bull; Stitches &bull; Laces &bull; Ribbon</span>
     </div>
   </footer>
 
@@ -797,7 +809,7 @@
       <div>
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <h3>♡ Your Bag</h3>
-          <button class="btn btn-lace" id="closeCartBtn" type="button">Tutup</button>
+          <button class="btn btn-lace" id="closeCartBtn" type="button">Close</button>
         </div>
         <div class="drawer-items" id="cartItems"></div>
       </div>
@@ -807,59 +819,221 @@
           <span id="cartSubtotal">$0.00</span>
         </div>
         <button class="btn btn-gold" id="checkoutBtn" type="button" style="width:100%;">
-          Lanjut Checkout
+          Proceed to Checkout
         </button>
       </div>
     </aside>
   </div>
 
   <script>
+    // Base prices stored in USD; converted for display in MYR and AED
+    const RATES = {
+      USD: { symbol: "$", rate: 1, prefix: true },
+      MYR: { symbol: "RM ", rate: 4.45, prefix: true },
+      AED: { symbol: "AED ", rate: 3.67, prefix: true }
+    };
+
     const items = [
       {
         id: 1,
         name: "Secret Tea Party Box",
         category: "tea",
-        price: 115.00,
-        meta: "8\" × 10\" · Felt Doll & Mini Table",
+        priceUSD: 115.00,
+        meta: "8\" × 10\" · Handmade Felt, Stitches & Ribbon",
         badge: "Tea Party",
-        motif: "Tea & Bows",
-        bg: "repeating-linear-gradient(90deg, rgba(110,144,181,0.25) 0 16px, rgba(248,244,236,0.95) 16px 32px)"
-        ,desc: "Adegan boneka felt menikmati jam teh sore dengan aksen pita biru dan bingkai emas."
+        motif: "Ribbon & Tea",
+        bg: "repeating-linear-gradient(90deg, rgba(110,144,181,0.25) 0 16px, rgba(248,244,236,0.95) 16px 32px)",
+        desc: "Handmade felt doll at a miniature tea table with fine stitches, lace trim, and French blue ribbon."
       },
       {
         id: 2,
         name: "Dear Dolly Bunny Pocket",
         category: "bunny",
-        price: 108.00,
-        meta: "8\" × 10\" · Felt Bunny & Lace Trim",
+        priceUSD: 108.00,
+        meta: "8\" × 10\" · Felt Bunny, Lace & Bow",
         badge: "Bunny & Ribbon",
-        motif: "Little Bunny",
+        motif: "Lace & Bunny",
         bg: "linear-gradient(180deg, #dce8f3 0%, #f8f4ec 58%, #dec5a5 100%)",
-        desc: "Boneka kelinci felt berpita lembut dengan nuansa gading, biru Prancis, dan detail bunga."
+        desc: "Hand-stitched felt bunny framed with delicate scalloped lace, ribbon bows, and warm champagne felt."
       },
       {
         id: 3,
         name: "Softest Chapter Keepsake",
         category: "keepsake",
-        price: 135.00,
-        meta: "11\" × 14\" · Layered Storybook",
-        badge: "Keepsake",
-        motif: "Storybook",
+        priceUSD: 135.00,
+        meta: "11\" × 14\" · Layered Felt & Lace",
+        badge: "Lace Keepsake",
+        motif: "Fine Stitches",
         bg: "linear-gradient(160deg, #f8f4ec 0%, #dec5a5 55%, #6e90b5 100%)",
-        desc: "Shadowbox edisi spesial untuk mengabadikan momen manis dengan sentuhan emas dan navy."
+        desc: "A handmade storybook keepsake featuring layered felt scenes, delicate lace borders, and ribbon accents."
       },
       {
         id: 4,
         name: "Blue Ribbon Vanity",
         category: "tea",
-        price: 112.00,
-        meta: "8\" × 10\" · Mini Mirror & Felt",
+        priceUSD: 112.00,
+        meta: "8\" × 10\" · Stitched Felt & Satin Ribbon",
         badge: "Tea Party",
-        motif: "Ribbon Room",
+        motif: "Satin Ribbon",
         bg: "linear-gradient(180deg, #dce8f3 0%, #f8f4ec 62%, #e5c482 100%)",
-        desc: "Sudut meja rias mini bergaya coquette dengan boneka felt dan hiasan pita mungil."
+        desc: "Coquette dressing vignette with hand-stitched felt details, miniature lace, and soft ribbon ties."
       },
       {
         id: 5,
-        name: "Whisker & Key Vignette",
-        category: "bunny
+        name: "Whisker & Lace Vignette",
+        category: "bunny",
+        priceUSD: 98.00,
+        meta: "6\" × 8\" · Petite Felt & Lace",
+        badge: "Bunny & Ribbon",
+        motif: "Sweet Lace",
+        bg: "repeating-linear-gradient(90deg, rgba(222,197,165,0.45) 0 14px, rgba(255,253,249,0.95) 14px 28px)",
+        desc: "Petite handmade shadowbox combining stitched felt charm, fine lace edging, and ribbon details."
+      },
+      {
+        id: 6,
+        name: "Midnight Ribbon Letter",
+        category: "keepsake",
+        priceUSD: 128.00,
+        meta: "8\" × 10\" · Navy, Lace & Ribbon",
+        badge: "Lace Keepsake",
+        motif: "Stitched Note",
+        bg: "linear-gradient(175deg, #172742 0%, #6e90b5 60%, #f8f4ec 100%)",
+        desc: "Handmade keepsake pairing deep navy tones with delicate lace, stitched motifs, and tied ribbon."
+      }
+    ];
+
+    let currentCurrency = "USD";
+    let currentFilter = "all";
+    const bag = new Map();
+
+    const currencySelect = document.getElementById("currencySelect");
+    const productGrid = document.getElementById("productGrid");
+    const cartCount = document.getElementById("cartCount");
+    const cartItems = document.getElementById("cartItems");
+    const cartSubtotal = document.getElementById("cartSubtotal");
+    const cartDrawer = document.getElementById("cartDrawer");
+
+    function formatPrice(usdAmount) {
+      const cfg = RATES[currentCurrency] || RATES.USD;
+      const converted = usdAmount * cfg.rate;
+      return `${cfg.symbol}${converted.toFixed(2)}`;
+    }
+
+    function renderGrid() {
+      const list = currentFilter === "all"
+        ? items
+        : items.filter((item) => item.category === currentFilter);
+
+      productGrid.innerHTML = list.map((item) => `
+        <article class="card">
+          <div class="card-frame" style="background:${item.bg};">
+            <span class="card-badge">${item.badge}</span>
+            <span class="card-motif">${item.motif}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">${item.name}</h3>
+              <span class="price">${formatPrice(item.priceUSD)}</span>
+            </div>
+            <div class="card-meta">${item.meta}</div>
+            <p class="card-desc">${item.desc}</p>
+            <button class="btn btn-blue" type="button" onclick="addItem(${item.id})">
+              ♡ Add to Bag
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function addItem(id) {
+      const found = items.find((i) => i.id === id);
+      if (!found) return;
+      const existing = bag.get(id);
+      bag.set(id, { ...found, qty: existing ? existing.qty + 1 : 1 });
+      renderBag();
+    }
+
+    function renderBag() {
+      let qty = 0;
+      let totalUSD = 0;
+
+      if (bag.size === 0) {
+        cartItems.innerHTML = `<p style="color:var(--muted);">Your bag is currently empty.</p>`;
+      } else {
+        cartItems.innerHTML = Array.from(bag.values()).map((item) => {
+          qty += item.qty;
+          const lineUSD = item.priceUSD * item.qty;
+          totalUSD += lineUSD;
+          return `
+            <div class="cart-item">
+              <div>
+                <strong style="color:var(--navy);">${item.name}</strong><br />
+                <span style="color:var(--muted);font-size:0.84rem;">${formatPrice(item.priceUSD)} &times; ${item.qty}</span>
+              </div>
+              <strong style="color:var(--gold);">${formatPrice(lineUSD)}</strong>
+            </div>
+          `;
+        }).join("");
+      }
+
+      cartCount.textContent = qty;
+      cartSubtotal.textContent = formatPrice(totalUSD);
+    }
+
+    currencySelect.addEventListener("change", (e) => {
+      currentCurrency = e.target.value;
+      renderGrid();
+      renderBag();
+    });
+
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        renderGrid();
+      });
+    });
+
+    document.getElementById("openCartBtn").addEventListener("click", () => {
+      cartDrawer.classList.add("open");
+      cartDrawer.setAttribute("aria-hidden", "false");
+    });
+
+    document.getElementById("closeCartBtn").addEventListener("click", () => {
+      cartDrawer.classList.remove("open");
+      cartDrawer.setAttribute("aria-hidden", "true");
+    });
+
+    cartDrawer.addEventListener("click", (e) => {
+      if (e.target === cartDrawer) {
+        cartDrawer.classList.remove("open");
+        cartDrawer.setAttribute("aria-hidden", "true");
+      }
+    });
+
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (bag.size === 0) return;
+      alert(`Static storefront preview (${currentCurrency}). Connect your checkout link or store backend to accept orders.`);
+    });
+
+    document.getElementById("customForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("reqName").value.trim();
+      const frame = document.getElementById("reqFrame").value;
+      document.getElementById("reqStatus").textContent =
+        `Thank you, ${name}! Your ${frame} custom request has been noted in this preview.`;
+      e.target.reset();
+    });
+
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      document.getElementById("mobileNav").classList.toggle("open");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    renderGrid();
+    renderBag();
+  </script>
+</body>
+</html>

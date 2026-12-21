@@ -3,34 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Millie &amp; Co. — Felt Doll Shadowbox Dioramas</title>
+  <title>Millie &amp; Co.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      /* Palette from swatch */
-      --champagne: #dec5a5;
-      --ivory: #f6f2ea;
-      --french-blue: #6e90b5;
-      --french-blue-deep: #55769a;
-      --gold: #bd903d;
-      --gold-bright: #cfa24e;
-      --navy: #172742;
-      --navy-soft: #263a5c;
-
-      /* Semantic tokens */
-      --bg: var(--ivory);
-      --surface: #fffdf9;
-      --surface-warm: var(--champagne);
-      --ink: var(--navy);
-      --muted: #4d5d75;
-      --accent: var(--french-blue);
-      --accent-hover: var(--french-blue-deep);
-      --highlight: var(--gold);
-      --border: #dfd4c2;
-      --radius: 16px;
-      --shadow: 0 12px 32px rgba(23, 39, 66, 0.08);
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --ink: #1e1b18;
+      --muted: #665f57;
+      --accent: #8c583a;
+      --accent-hover: #6f432a;
+      --border: #e6dfd5;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(30, 27, 24, 0.06);
     }
 
     * {
@@ -47,7 +34,7 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -56,37 +43,22 @@
       text-decoration: none;
     }
 
-    button, input, select, textarea {
+    button, input {
       font-family: inherit;
     }
 
     .container {
-      width: min(1160px, 92%);
+      width: min(1140px, 92%);
       margin: 0 auto;
-    }
-
-    /* Announcement bar */
-    .announcement {
-      background: var(--navy);
-      color: var(--ivory);
-      text-align: center;
-      padding: 0.55rem 1rem;
-      font-size: 0.82rem;
-      letter-spacing: 0.04em;
-    }
-
-    .announcement span {
-      color: var(--gold-bright);
-      font-weight: 600;
     }
 
     /* Header */
     header {
       position: sticky;
       top: 0;
-      z-index: 30;
-      background: rgba(246, 242, 234, 0.92);
-      backdrop-filter: blur(12px);
+      z-index: 20;
+      background: rgba(250, 247, 242, 0.9);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
 
@@ -94,34 +66,27 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 76px;
+      height: 72px;
       gap: 1rem;
     }
 
     .brand {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.95rem;
-      font-weight: 700;
+      font-size: 1.85rem;
+      font-weight: 600;
       letter-spacing: 0.02em;
-      color: var(--navy);
-    }
-
-    .brand em {
-      color: var(--gold);
-      font-style: italic;
     }
 
     nav {
       display: flex;
       align-items: center;
-      gap: 1.85rem;
-      font-size: 0.94rem;
-      font-weight: 500;
+      gap: 1.75rem;
+      font-size: 0.95rem;
       color: var(--muted);
     }
 
     nav a:hover {
-      color: var(--navy);
+      color: var(--ink);
     }
 
     .nav-actions {
@@ -135,103 +100,76 @@
       align-items: center;
       justify-content: center;
       gap: 0.45rem;
-      padding: 0.74rem 1.35rem;
+      padding: 0.72rem 1.35rem;
       border-radius: 999px;
       border: 1px solid transparent;
-      font-size: 0.9rem;
-      font-weight: 600;
+      font-size: 0.92rem;
+      font-weight: 500;
       cursor: pointer;
       transition: all 0.2s ease;
     }
 
     .btn-primary {
-      background: var(--french-blue);
-      color: #ffffff;
+      background: var(--accent);
+      color: #fff;
     }
 
     .btn-primary:hover {
-      background: var(--french-blue-deep);
-      transform: translateY(-1px);
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: #ffffff;
-    }
-
-    .btn-gold:hover {
-      background: #a47b30;
+      background: var(--accent-hover);
     }
 
     .btn-outline {
       background: transparent;
-      border-color: var(--navy);
-      color: var(--navy);
+      border-color: var(--border);
+      color: var(--ink);
     }
 
     .btn-outline:hover {
-      background: var(--navy);
-      color: var(--ivory);
+      border-color: var(--ink);
     }
 
     .menu-toggle {
       display: none;
-      background: var(--surface);
+      background: none;
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.45rem 0.72rem;
+      border-radius: 8px;
+      padding: 0.45rem 0.7rem;
       font-size: 1.1rem;
-      color: var(--navy);
       cursor: pointer;
     }
 
     /* Hero */
     .hero {
-      padding: 4.5rem 0 3.8rem;
+      padding: 5rem 0 4rem;
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 2.8rem;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
       align-items: center;
     }
 
     .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.76rem;
+      display: inline-block;
+      font-size: 0.78rem;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--gold);
-      margin-bottom: 0.95rem;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 18px;
-      height: 1.5px;
-      background: var(--gold);
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
     }
 
     h1 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.75rem, 5vw, 4.35rem);
-      line-height: 1.06;
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      line-height: 1.08;
       font-weight: 600;
-      color: var(--navy);
-      margin-bottom: 1.2rem;
-    }
-
-    h1 em {
-      font-style: italic;
-      color: var(--french-blue-deep);
+      margin-bottom: 1.15rem;
     }
 
     .hero p {
       color: var(--muted);
-      font-size: 1.04rem;
+      font-size: 1.05rem;
       max-width: 52ch;
-      margin-bottom: 1.9rem;
+      margin-bottom: 1.8rem;
     }
 
     .hero-cta {
@@ -240,90 +178,35 @@
       gap: 0.85rem;
     }
 
-    /* Shadowbox frame preview in Hero */
-    .shadowbox-stage {
-      background: linear-gradient(160deg, var(--champagne) 0%, #eadbc6 100%);
-      border-radius: 26px;
+    .hero-visual {
+      background: linear-gradient(145deg, #eadfd2, #d6c3ae);
+      border-radius: 24px;
+      min-height: 410px;
       padding: 2rem;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--border);
-    }
-
-    .shadowbox-frame {
-      background: var(--navy);
-      padding: 14px;
-      border-radius: 14px;
-      box-shadow: inset 0 0 0 2px var(--gold), 0 18px 35px rgba(23, 39, 66, 0.25);
-    }
-
-    .shadowbox-scene {
-      background: linear-gradient(180deg, #b8cde2 0%, #dce7f2 58%, #ead8bf 58%, var(--champagne) 100%);
-      border-radius: 8px;
-      min-height: 310px;
-      padding: 1.4rem;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-end;
+      box-shadow: var(--shadow);
       position: relative;
-      border: 1px solid rgba(207, 162, 78, 0.55);
+      overflow: hidden;
     }
 
-    .scene-tag {
-      align-self: flex-start;
-      background: var(--navy);
-      color: var(--ivory);
-      font-size: 0.72rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.35rem 0.75rem;
-      border-radius: 999px;
-      border: 1px solid var(--gold);
+    .hero-badge {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.3rem;
+      max-width: 280px;
     }
 
-    .scene-caption {
-      background: rgba(255, 253, 249, 0.94);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--gold);
-      border-radius: 12px;
-      padding: 1rem 1.15rem;
-    }
-
-    .scene-caption strong {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.35rem;
+    .hero-badge strong {
       display: block;
-      color: var(--navy);
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
     }
 
-    .scene-caption span {
-      font-size: 0.85rem;
+    .hero-badge span {
+      font-size: 0.84rem;
       color: var(--muted);
-    }
-
-    /* Palette Strip */
-    .palette-strip {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 0.65rem;
-      margin-top: 1.15rem;
-    }
-
-    .swatch {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.45rem;
-      text-align: center;
-      font-size: 0.72rem;
-      color: var(--navy);
-      font-weight: 500;
-    }
-
-    .swatch-dot {
-      height: 18px;
-      border-radius: 6px;
-      margin-bottom: 0.35rem;
-      border: 1px solid rgba(23, 39, 66, 0.12);
     }
 
     /* Sections */
@@ -336,16 +219,15 @@
       justify-content: space-between;
       align-items: flex-end;
       flex-wrap: wrap;
-      gap: 1.25rem;
-      margin-bottom: 2rem;
+      gap: 1rem;
+      margin-bottom: 2.2rem;
     }
 
     h2 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.1rem, 3.6vw, 2.9rem);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
       font-weight: 600;
-      line-height: 1.12;
-      color: var(--navy);
+      line-height: 1.15;
     }
 
     .section-head p {
@@ -353,38 +235,11 @@
       max-width: 44ch;
     }
 
-    /* Filter pills */
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 2rem;
-    }
-
-    .filter-btn {
-      padding: 0.5rem 1.1rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      font-size: 0.86rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-btn.active,
-    .filter-btn:hover {
-      background: var(--navy);
-      color: var(--ivory);
-      border-color: var(--navy);
-    }
-
-    /* Diorama Cards */
+    /* Products Grid */
     .grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1.65rem;
+      gap: 1.6rem;
     }
 
     .card {
@@ -395,54 +250,18 @@
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
-      transition: transform 0.2s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
     }
 
     .card-thumb {
-      height: 225px;
-      padding: 16px;
-      background: var(--champagne);
+      height: 220px;
+      background: #efe7dc;
       display: flex;
-      align-items: stretch;
-    }
-
-    .card-inner-box {
-      flex: 1;
-      border-radius: 8px;
-      border: 5px solid var(--navy);
-      box-shadow: inset 0 0 0 1.5px var(--gold);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 0.85rem;
-      color: var(--navy);
-    }
-
-    .card-badge {
-      align-self: flex-start;
-      background: var(--surface);
-      color: var(--navy);
-      border: 1px solid var(--gold);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 0.22rem 0.65rem;
-      border-radius: 999px;
-    }
-
-    .card-scene-label {
+      align-items: center;
+      justify-content: center;
       font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      color: var(--accent);
       font-style: italic;
-      font-size: 1.45rem;
-      font-weight: 600;
-      color: var(--navy);
-      background: rgba(255, 253, 249, 0.85);
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      align-self: flex-end;
     }
 
     .card-body {
@@ -456,116 +275,72 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 0.75rem;
-      margin-bottom: 0.35rem;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
     }
 
     .card-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.45rem;
       font-weight: 600;
-      color: var(--navy);
+      font-size: 1.05rem;
     }
 
     .price {
       font-weight: 600;
-      color: var(--gold);
-      white-space: nowrap;
-    }
-
-    .card-dims {
-      font-size: 0.78rem;
-      color: var(--french-blue-deep);
-      font-weight: 600;
-      margin-bottom: 0.65rem;
+      color: var(--accent);
     }
 
     .card-desc {
       color: var(--muted);
       font-size: 0.9rem;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
       flex: 1;
     }
 
-    /* Craft & Commission Section */
-    .split-panel {
+    /* About & Newsletter */
+    .about-box {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 22px;
+      border-radius: 20px;
       padding: 2.5rem;
-      box-shadow: var(--shadow);
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 2.5rem;
-      align-items: start;
+      align-items: center;
     }
 
-    .split-panel p {
+    .about-box p {
       color: var(--muted);
       margin-top: 0.75rem;
     }
 
-    .craft-list {
-      list-style: none;
-      margin-top: 1.25rem;
-      display: grid;
+    .newsletter-form {
+      display: flex;
       gap: 0.65rem;
-      font-size: 0.92rem;
-      color: var(--navy);
+      margin-top: 1.1rem;
     }
 
-    .craft-list li::before {
-      content: "✦ ";
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .commission-box {
+    .newsletter-form input {
+      flex: 1;
+      padding: 0.75rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
       background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.6rem;
-    }
-
-    .commission-box h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.7rem;
-      color: var(--navy);
-      margin-bottom: 0.35rem;
-    }
-
-    .form-grid {
-      display: grid;
-      gap: 0.85rem;
-      margin-top: 1rem;
-    }
-
-    .form-grid input,
-    .form-grid select,
-    .form-grid textarea {
-      width: 100%;
-      padding: 0.75rem 0.95rem;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--navy);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
     }
 
     .status-msg {
-      margin-top: 0.65rem;
-      font-size: 0.86rem;
-      font-weight: 500;
-      color: var(--french-blue-deep);
+      margin-top: 0.6rem;
+      font-size: 0.85rem;
+      color: var(--accent);
       min-height: 1.2em;
     }
 
     /* Footer */
     footer {
-      background: var(--navy);
-      color: var(--ivory);
-      padding: 2.4rem 0;
-      margin-top: 2rem;
+      border-top: 1px solid var(--border);
+      padding: 2.2rem 0;
+      color: var(--muted);
+      font-size: 0.88rem;
     }
 
     .footer-wrap {
@@ -574,21 +349,16 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 1rem;
-      font-size: 0.9rem;
-    }
-
-    .footer-wrap span:last-child {
-      color: var(--champagne);
     }
 
     /* Cart Drawer */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(23, 39, 66, 0.5);
+      background: rgba(30, 27, 24, 0.45);
       display: none;
       justify-content: flex-end;
-      z-index: 60;
+      z-index: 50;
     }
 
     .drawer-backdrop.open {
@@ -596,20 +366,13 @@
     }
 
     .drawer {
-      width: min(410px, 100%);
+      width: min(400px, 100%);
       background: var(--surface);
       height: 100%;
       padding: 1.5rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      border-left: 2px solid var(--gold);
-    }
-
-    .drawer h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.7rem;
-      color: var(--navy);
     }
 
     .drawer-items {
@@ -630,10 +393,11 @@
       font-size: 0.92rem;
     }
 
-    @media (max-width: 900px) {
+    /* Responsive */
+    @media (max-width: 860px) {
       .hero,
       .grid,
-      .split-panel {
+      .about-box {
         grid-template-columns: 1fr;
       }
 
@@ -644,13 +408,13 @@
       nav {
         display: none;
         position: absolute;
-        top: 76px;
+        top: 72px;
         left: 0;
         right: 0;
-        background: var(--ivory);
+        background: var(--bg);
         border-bottom: 1px solid var(--border);
         flex-direction: column;
-        padding: 1.3rem;
+        padding: 1.25rem;
         gap: 1rem;
       }
 
@@ -662,26 +426,16 @@
         display: inline-block;
       }
     }
-
-    @media (max-width: 520px) {
-      .palette-strip {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
   </style>
 </head>
 <body>
-  <div class="announcement">
-    Hand-stitched miniature worlds in <span>Champagne, French Blue &amp; Gold</span> — Custom shadowboxes open
-  </div>
-
   <header>
     <div class="container nav-wrap">
-      <a href="#" class="brand">Millie <em>&amp;</em> Co.</a>
+      <a href="#" class="brand">Millie &amp; Co.</a>
       <nav id="mobileNav">
-        <a href="#dioramas">Shadowboxes</a>
-        <a href="#craft">The Craft</a>
-        <a href="#commission">Custom Orders</a>
+        <a href="#featured">Featured</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
       </nav>
       <div class="nav-actions">
         <button class="btn btn-outline" id="openCartBtn" type="button">
@@ -695,108 +449,56 @@
   <main>
     <section class="hero container">
       <div>
-        <span class="eyebrow">Felt Doll Shadowbox Dioramas</span>
-        <h1>Tiny stories framed in <em>hand-cut felt</em> &amp; gold.</h1>
+        <span class="eyebrow">Small-Batch Goods</span>
+        <h1>Thoughtful essentials crafted for everyday warmth.</h1>
         <p>
-          Millie &amp; Co. creates heirloom shadowbox dioramas featuring needle-felted
-          and stitched miniature dolls, layered botanicals, and storybook rooms built
-          to sit on shelves, mantels, or bedside tables.
+          Replace this placeholder copy with your exact brand tagline, collection highlight,
+          or studio overview from Millie &amp; Co.
         </p>
         <div class="hero-cta">
-          <a href="#dioramas" class="btn btn-primary">Shop Dioramas</a>
-          <a href="#commission" class="btn btn-gold">Request Custom Box</a>
+          <a href="#featured" class="btn btn-primary">Explore Collection</a>
+          <a href="#about" class="btn btn-outline">Learn More</a>
         </div>
       </div>
-
-      <div class="shadowbox-stage">
-        <div class="shadowbox-frame">
-          <div class="shadowbox-scene">
-            <span class="scene-tag">Signature Shadowbox</span>
-            <div class="scene-caption">
-              <strong>Sunday in the Blue Parlor</strong>
-              <span>8&Prime; &times; 10&Prime; deep wood frame &bull; Felt doll &amp; layered drapery</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="palette-strip" aria-label="Brand color palette">
-          <div class="swatch">
-            <div class="swatch-dot" style="background:#dec5a5;"></div>
-            Champagne
-          </div>
-          <div class="swatch">
-            <div class="swatch-dot" style="background:#f6f2ea;"></div>
-            Ivory
-          </div>
-          <div class="swatch">
-            <div class="swatch-dot" style="background:#6e90b5;"></div>
-            French Blue
-          </div>
-          <div class="swatch">
-            <div class="swatch-dot" style="background:#bd903d;"></div>
-            Gold
-          </div>
-          <div class="swatch">
-            <div class="swatch-dot" style="background:#172742;"></div>
-            Navy
-          </div>
+      <div class="hero-visual">
+        <div class="hero-badge">
+          <strong>Signature Edit</strong>
+          <span>Swap in your hero photography or showcase piece here.</span>
         </div>
       </div>
     </section>
 
-    <section id="dioramas" class="container">
+    <section id="featured" class="container">
       <div class="section-head">
         <div>
-          <span class="eyebrow">Curated Editions</span>
-          <h2>Shadowbox Dioramas</h2>
+          <span class="eyebrow">Curated Picks</span>
+          <h2>Featured Items</h2>
         </div>
-        <p>Each piece is assembled by hand with wool felt, linen accents, and archival framing.</p>
+        <p>Update item names, prices, and descriptions to match your live catalog.</p>
       </div>
-
-      <div class="filters" role="tablist" aria-label="Filter dioramas">
-        <button class="filter-btn active" data-filter="all" type="button">All Scenes</button>
-        <button class="filter-btn" data-filter="parlor" type="button">Storybook Rooms</button>
-        <button class="filter-btn" data-filter="garden" type="button">Botanical &amp; Coastal</button>
-        <button class="filter-btn" data-filter="keepsake" type="button">Keepsake Editions</button>
-      </div>
-
       <div class="grid" id="productGrid"></div>
     </section>
 
-    <section id="craft" class="container">
-      <div class="split-panel" id="commission">
+    <section id="about" class="container">
+      <div class="about-box">
         <div>
-          <span class="eyebrow">Behind the Frame</span>
-          <h2>Sculpted in felt, layered for depth.</h2>
+          <span class="eyebrow">About Millie &amp; Co.</span>
+          <h2>Made with care, built to last.</h2>
           <p>
-            Every diorama begins with hand-shaped felt figures, miniature props, and
-            tiered backdrop cutouts so light catches each depth plane inside the box.
+            Add your brand story, materials, or mission statement here. This layout is
+            self-contained in a single HTML file so you can deploy directly to Vercel or
+            any static host.
           </p>
-          <ul class="craft-list">
-            <li>100% wool &amp; craft felt dolls with stitched details</li>
-            <li>Navy &amp; brushed-gold accented shadowbox framing</li>
-            <li>Optional brass nameplate or gift-ready keepsake wrap</li>
-          </ul>
         </div>
-
-        <div class="commission-box">
-          <span class="eyebrow">Bespoke Requests</span>
-          <h3>Commission a Custom Diorama</h3>
-          <p style="font-size:0.9rem;color:var(--muted);">
-            Share your doll character, room setting, or gift occasion.
-          </p>
-          <form class="form-grid" id="commissionForm">
-            <input type="text" id="clientName" placeholder="Your name" required />
-            <input type="email" id="clientEmail" placeholder="Email address" required />
-            <select id="boxSize" aria-label="Shadowbox size">
-              <option value="6x8 Shadowbox">6&Prime; &times; 8&Prime; Petite Shadowbox</option>
-              <option value="8x10 Shadowbox" selected>8&Prime; &times; 10&Prime; Classic Shadowbox</option>
-              <option value="11x14 Shadowbox">11&Prime; &times; 14&Prime; Gallery Shadowbox</option>
-            </select>
-            <textarea id="sceneIdea" rows="3" placeholder="Describe the felt doll outfit, colors, or scene story..." required></textarea>
-            <button class="btn btn-primary" type="submit">Send Commission Note</button>
+        <div id="contact">
+          <span class="eyebrow">Stay in the Loop</span>
+          <h3>Join the mailing list</h3>
+          <p>Get updates on new drops, restocks, and seasonal notes.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="emailInput" placeholder="you@example.com" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
           </form>
-          <div class="status-msg" id="commissionStatus"></div>
+          <div class="status-msg" id="statusMsg"></div>
         </div>
       </div>
     </section>
@@ -804,8 +506,8 @@
 
   <footer>
     <div class="container footer-wrap">
-      <span>&copy; <span id="year"></span> Millie &amp; Co. Felt Doll Shadowbox Dioramas.</span>
-      <span>Champagne &bull; Ivory &bull; French Blue &bull; Gold &bull; Navy</span>
+      <span>&copy; <span id="year"></span> Millie &amp; Co. All rights reserved.</span>
+      <span>Built as a standalone <code>index.html</code> starter.</span>
     </div>
   </footer>
 
@@ -813,128 +515,71 @@
     <aside class="drawer">
       <div>
         <div style="display:flex;justify-content:space-between;align-items:center;">
-          <h3>Your Shadowbox Bag</h3>
+          <h3>Your Bag</h3>
           <button class="btn btn-outline" id="closeCartBtn" type="button">Close</button>
         </div>
         <div class="drawer-items" id="cartItems"></div>
       </div>
       <div>
-        <div style="display:flex;justify-content:space-between;font-weight:600;margin-bottom:1rem;color:var(--navy);">
+        <div style="display:flex;justify-content:space-between;font-weight:600;margin-bottom:1rem;">
           <span>Subtotal</span>
           <span id="cartSubtotal">$0.00</span>
         </div>
-        <button class="btn btn-gold" id="checkoutBtn" type="button" style="width:100%;">
-          Proceed to Checkout
+        <button class="btn btn-primary" id="checkoutBtn" type="button" style="width:100%;">
+          Checkout Demo
         </button>
       </div>
     </aside>
   </div>
 
   <script>
-    const dioramas = [
+    const products = [
       {
         id: 1,
-        name: "Afternoon Tea in French Blue",
-        category: "parlor",
-        price: 118.00,
-        dims: "8\" × 10\" × 2\" Shadowbox",
-        badge: "Storybook Room",
-        sceneText: "Tea & Felt",
-        bg: "linear-gradient(175deg, #dce7f2 0%, #6e90b5 52%, #dec5a5 52%, #f6f2ea 100%)",
-        desc: "Felt doll seated beside a miniature table, draped curtains, and warm champagne trim."
+        name: "Classic Piece No. 01",
+        price: 48.00,
+        tag: "Best Seller",
+        desc: "Timeless everyday staple with clean finishing and balanced proportions."
       },
       {
         id: 2,
-        name: "Harbor Breeze & Gold Compass",
-        category: "garden",
-        price: 126.00,
-        dims: "8\" × 10\" × 2\" Shadowbox",
-        badge: "Botanical & Coastal",
-        sceneText: "Coastal Drift",
-        bg: "linear-gradient(175deg, #c6daee 0%, #55769a 56%, #dec5a5 56%, #ebd9c0 100%)",
-        desc: "Layered ocean waves in French blue and navy with a felt traveler and gold accents."
+        name: "Studio Edit No. 02",
+        price: 64.00,
+        tag: "Limited Run",
+        desc: "Crafted in small batches using tactile, durable materials."
       },
       {
         id: 3,
-        name: "Midnight Library Keepsake",
-        category: "keepsake",
-        price: 142.00,
-        dims: "11\" × 14\" × 2.5\" Shadowbox",
-        badge: "Keepsake Edition",
-        sceneText: "Quiet Study",
-        bg: "linear-gradient(175deg, #263a5c 0%, #172742 62%, #dec5a5 62%, #f6f2ea 100%)",
-        desc: "Deep navy room diorama with stitched bookshelves, warm gold details, and a reading doll."
-      },
-      {
-        id: 4,
-        name: "Champagne Garden Bouquet",
-        category: "garden",
-        price: 96.00,
-        dims: "6\" × 8\" × 2\" Shadowbox",
-        badge: "Botanical & Coastal",
-        sceneText: "Petal & Felt",
-        bg: "linear-gradient(175deg, #f6f2ea 0%, #dec5a5 55%, #b8cde2 55%, #6e90b5 100%)",
-        desc: "Compact shadowbox pairing creamy blooms, soft blue skies, and a hand-stitched doll."
-      },
-      {
-        id: 5,
-        name: "Velvet Dressing Table",
-        category: "parlor",
-        price: 112.00,
-        dims: "8\" × 10\" × 2\" Shadowbox",
-        badge: "Storybook Room",
-        sceneText: "Vanity Scene",
-        bg: "linear-gradient(175deg, #dec5a5 0%, #f6f2ea 54%, #6e90b5 54%, #172742 100%)",
-        desc: "Miniature mirror, felt ribbons, and layered room depth crafted for gift-giving."
-      },
-      {
-        id: 6,
-        name: "Starlight Nursery Vignette",
-        category: "keepsake",
-        price: 134.00,
-        dims: "8\" × 10\" × 2\" Shadowbox",
-        badge: "Keepsake Edition",
-        sceneText: "Starlight",
-        bg: "linear-gradient(175deg, #172742 0%, #6e90b5 58%, #f6f2ea 58%, #dec5a5 100%)",
-        desc: "A gentle night-sky diorama with gold stars, ivory clouds, and a sleepy felt doll."
+        name: "Everyday Set No. 03",
+        price: 82.00,
+        tag: "New Arrival",
+        desc: "Designed to pair effortlessly across daily routines and gifting."
       }
     ];
 
-    let activeFilter = "all";
     const cart = new Map();
-
     const productGrid = document.getElementById("productGrid");
     const cartCount = document.getElementById("cartCount");
     const cartItems = document.getElementById("cartItems");
     const cartSubtotal = document.getElementById("cartSubtotal");
     const cartDrawer = document.getElementById("cartDrawer");
 
-    function formatMoney(amount) {
-      return "$" + amount.toFixed(2);
+    function formatMoney(val) {
+      return "$" + val.toFixed(2);
     }
 
-    function renderDioramas() {
-      const visible = activeFilter === "all"
-        ? dioramas
-        : dioramas.filter((item) => item.category === activeFilter);
-
-      productGrid.innerHTML = visible.map((item) => `
+    function renderProducts() {
+      productGrid.innerHTML = products.map((p) => `
         <article class="card">
-          <div class="card-thumb">
-            <div class="card-inner-box" style="background:${item.bg};">
-              <span class="card-badge">${item.badge}</span>
-              <span class="card-scene-label">${item.sceneText}</span>
-            </div>
-          </div>
+          <div class="card-thumb">${p.tag}</div>
           <div class="card-body">
             <div class="card-top">
-              <h3 class="card-title">${item.name}</h3>
-              <span class="price">${formatMoney(item.price)}</span>
+              <h3 class="card-title">${p.name}</h3>
+              <span class="price">${formatMoney(p.price)}</span>
             </div>
-            <div class="card-dims">${item.dims}</div>
-            <p class="card-desc">${item.desc}</p>
-            <button class="btn btn-primary" type="button" onclick="addToCart(${item.id})">
-              Add Shadowbox to Bag
+            <p class="card-desc">${p.desc}</p>
+            <button class="btn btn-primary" type="button" onclick="addToCart(${p.id})">
+              Add to Bag
             </button>
           </div>
         </article>
@@ -942,7 +587,7 @@
     }
 
     function addToCart(id) {
-      const item = dioramas.find((d) => d.id === id);
+      const item = products.find((p) => p.id === id);
       if (!item) return;
       const existing = cart.get(id);
       cart.set(id, { ...item, qty: existing ? existing.qty + 1 : 1 });
@@ -954,7 +599,7 @@
       let subtotal = 0;
 
       if (cart.size === 0) {
-        cartItems.innerHTML = `<p style="color:var(--muted);">No shadowboxes in your bag yet.</p>`;
+        cartItems.innerHTML = `<p style="color:var(--muted);">Your bag is currently empty.</p>`;
       } else {
         cartItems.innerHTML = Array.from(cart.values()).map((item) => {
           totalQty += item.qty;
@@ -962,10 +607,10 @@
           return `
             <div class="cart-item">
               <div>
-                <strong style="color:var(--navy);">${item.name}</strong><br />
-                <span style="color:var(--muted);font-size:0.84rem;">${formatMoney(item.price)} &times; ${item.qty}</span>
+                <strong>${item.name}</strong><br />
+                <span style="color:var(--muted);">${formatMoney(item.price)} &times; ${item.qty}</span>
               </div>
-              <strong style="color:var(--gold);">${formatMoney(item.price * item.qty)}</strong>
+              <strong>${formatMoney(item.price * item.qty)}</strong>
             </div>
           `;
         }).join("");
@@ -974,15 +619,6 @@
       cartCount.textContent = totalQty;
       cartSubtotal.textContent = formatMoney(subtotal);
     }
-
-    document.querySelectorAll(".filter-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeFilter = btn.dataset.filter;
-        renderDioramas();
-      });
-    });
 
     document.getElementById("openCartBtn").addEventListener("click", () => {
       cartDrawer.classList.add("open");
@@ -1003,15 +639,13 @@
 
     document.getElementById("checkoutBtn").addEventListener("click", () => {
       if (cart.size === 0) return;
-      alert("Starter storefront demo — connect Stripe, Shopify, or your checkout link to accept orders.");
+      alert("This is a static starter demo. Connect Stripe or your store backend for live checkout.");
     });
 
-    document.getElementById("commissionForm").addEventListener("submit", (e) => {
+    document.getElementById("newsletterForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      const name = document.getElementById("clientName").value.trim();
-      const size = document.getElementById("boxSize").value;
-      document.getElementById("commissionStatus").textContent =
-        `Thanks, ${name}! Your ${size} diorama inquiry is noted in this preview.`;
+      const email = document.getElementById("emailInput").value.trim();
+      document.getElementById("statusMsg").textContent = `Subscribed ${email} (demo state).`;
       e.target.reset();
     });
 
@@ -1021,7 +655,7 @@
 
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    renderDioramas();
+    renderProducts();
     updateCartUI();
   </script>
 </body>

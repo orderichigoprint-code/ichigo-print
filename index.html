@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ichigo Print — Custom Acrylic, Stickers & Button Pins</title>
+  <title>Ichigo Print — Custom Acrylic, Stickers, Button Pins & Chibi Commissions</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -241,7 +241,7 @@
 
     .section-head p {
       color: var(--muted);
-      max-width: 60ch;
+      max-width: 62ch;
     }
 
     /* Hero */
@@ -270,8 +270,45 @@
     .hero p.lead {
       color: var(--muted);
       font-size: 1.02rem;
-      margin-bottom: 1.6rem;
-      max-width: 52ch;
+      margin-bottom: 1.35rem;
+      max-width: 54ch;
+    }
+
+    .contact-chips {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .contact-link:hover {
+      background: var(--pink-100);
+      border-color: var(--pink-300);
+      transform: translateY(-1px);
+    }
+
+    .contact-link.wa {
+      background: var(--sage-100);
+      border-color: var(--sage-200);
+      color: var(--sage-700);
+    }
+
+    .contact-link.wa:hover {
+      background: var(--sage-200);
     }
 
     .btn-row {
@@ -651,8 +688,8 @@
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.75);
-      padding: 1.6rem 0;
+      background: rgba(255, 255, 255, 0.78);
+      padding: 1.75rem 0;
       font-size: 0.86rem;
       color: var(--muted);
     }
@@ -663,6 +700,23 @@
       justify-content: space-between;
       gap: 1rem;
       flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-social {
+      color: var(--sage-700);
+      font-weight: 600;
+    }
+
+    .footer-social:hover {
+      color: var(--pink-600);
+      text-decoration: underline;
     }
 
     .secret-trigger {
@@ -722,7 +776,7 @@
   <!-- Live Order Status Banner -->
   <div id="statusBar" class="status-bar">
     <span class="status-dot"></span>
-    <span id="statusText">Orders Open — Custom Acrylic, Stickers & Button Pins</span>
+    <span id="statusText">Orders Open — Acrylic, Stickers, Button Pins & Chibi Commissions</span>
   </div>
 
   <!-- Top Navigation -->
@@ -750,13 +804,29 @@
     <section id="page-home" class="page active">
       <div class="hero">
         <div>
-          <div class="eyebrow">✨ Custom Fan Merch & Cute Stationery</div>
+          <div class="eyebrow">✨ Custom Fan Merch &amp; Close-Up Chibi Emotes</div>
           <h1>Sweet custom prints crafted with <span>soft pastel charm</span>.</h1>
           <p class="lead">
             Welcome to <strong>Ichigo Print</strong>! We create custom acrylic keychains &amp; charms,
-            glossy/holographic stickers, and button pins for your characters, original art,
-            events, and small shop goodies.
+            glossy/holographic stickers, button pins, and <strong>close-up chibi emote illustrations</strong>
+            for your characters, original art, events, and small shop goodies.
           </p>
+
+          <div class="contact-chips" aria-label="Official Channels">
+            <a class="contact-link wa" href="https://wa.me/6281383005037" target="_blank" rel="noopener noreferrer">
+              💬 WhatsApp: +6281383005037
+            </a>
+            <a class="contact-link" href="https://www.instagram.com/ichigo.print/" target="_blank" rel="noopener noreferrer">
+              📸 Instagram: @ichigo.print
+            </a>
+            <a class="contact-link" href="https://www.threads.net/@ichigo.print" target="_blank" rel="noopener noreferrer">
+              🧵 Threads: @ichigo.print
+            </a>
+            <a class="contact-link" href="https://www.tiktok.com/@ichigo.print" target="_blank" rel="noopener noreferrer">
+              🎵 TikTok: @ichigo.print
+            </a>
+          </div>
+
           <div class="btn-row">
             <button class="btn btn-primary" onclick="navigateTo('order')">Place Custom Order</button>
             <button class="btn btn-secondary" onclick="navigateTo('pricelist')">View Pricelist</button>
@@ -774,11 +844,21 @@
             <h3>Die-Cut &amp; Kiss-Cut Stickers</h3>
             <p>Water-resistant vinyl with glossy, matte, or dreamy holo finishes.</p>
           </div>
+          <div class="preview-card">
+            <span class="tag-pill">Button Pins</span>
+            <h3>Badge Pins &amp; Mini Freebies</h3>
+            <p>Crisp full-color pins for ita bags, pouches, lanyards, and order freebies.</p>
+          </div>
+          <div class="preview-card" style="background: linear-gradient(135deg, var(--pink-50), var(--sage-50));">
+            <span class="tag-pill sage">Chibi Commish</span>
+            <h3>Close-Up Chibi Emotes</h3>
+            <p>Expressive face &amp; shoulder close-ups only—ideal for emotes, icons &amp; charms.</p>
+          </div>
           <div class="preview-card tall">
             <div>
-              <span class="tag-pill">Button Pins</span>
-              <h3>Badge Pins &amp; Mini Freebies</h3>
-              <p>Crisp full-color pins for ita bags, pouches, lanyards, and order freebies.</p>
+              <span class="tag-pill">Custom &amp; Ready-to-Print</span>
+              <h3>From Chibi Emotes to Finished Merch</h3>
+              <p>Order close-up chibi illustrations or turn your existing art into prints.</p>
             </div>
             <button class="btn btn-outline" onclick="navigateTo('testimoni')">Read Reviews →</button>
           </div>
@@ -788,28 +868,28 @@
       <div class="mt-3">
         <div class="section-head">
           <h2>How Ordering Works</h2>
-          <p>Simple, friendly steps from artwork check to packed delivery.</p>
+          <p>Simple, friendly steps from sketch/artwork check to packed delivery or digital files.</p>
         </div>
         <div class="grid-3">
           <div class="card">
             <div class="step-num">1</div>
             <h3>Check Pricelist &amp; Specs</h3>
             <p style="color: var(--muted); font-size: 0.92rem;">
-              Pick your product type, size, and finish—or estimate your total right inside the Order tab.
+              Pick your print item or close-up chibi emote commission—and estimate your total in the Order tab.
             </p>
           </div>
           <div class="card">
             <div class="step-num">2</div>
-            <h3>Send Your Artwork</h3>
+            <h3>Send References or Artwork</h3>
             <p style="color: var(--muted); font-size: 0.92rem;">
-              Submit your order summary and share your high-res PNG/PSD/AI artwork plus cut-line notes.
+              For chibi commissions, share character references &amp; expressions (close-up only). For prints, send high-res PNG/PSD/AI files.
             </p>
           </div>
           <div class="card">
             <div class="step-num">3</div>
-            <h3>Production &amp; Shipping</h3>
+            <h3>Approval &amp; Delivery</h3>
             <p style="color: var(--muted); font-size: 0.92rem;">
-              Once confirmed and paid, we print, assemble, quality-check, and pack your items with care.
+              Digital chibi files are delivered cleanly after approval; physical prints are crafted and packed with care.
             </p>
           </div>
         </div>
@@ -822,8 +902,8 @@
         <div class="eyebrow">🌸 Transparent Rates</div>
         <h2>Pricelist</h2>
         <p>
-          Unit prices shown below for single custom pieces; bulk/event quantities can be calculated
-          in the Order page.
+          Rates shown below for single items or emotes, plus emote bundles; chibi commissions are
+          <strong>close-up only</strong> (face &amp; shoulder/collar framing).
         </p>
       </div>
 
@@ -832,6 +912,7 @@
         <button class="chip" data-filter="acrylic" onclick="setPriceFilter('acrylic')">Acrylic</button>
         <button class="chip" data-filter="stickers" onclick="setPriceFilter('stickers')">Stickers</button>
         <button class="chip" data-filter="pins" onclick="setPriceFilter('pins')">Button Pins</button>
+        <button class="chip" data-filter="chibi" onclick="setPriceFilter('chibi')">Chibi Commish</button>
       </div>
 
       <div class="grid-3" id="pricelistGrid"></div>
@@ -842,7 +923,7 @@
       <div class="section-head">
         <div class="eyebrow">🍓 Happy Buyers</div>
         <h2>Testimoni</h2>
-        <p>Kind words from collectors, artists, and shops who ordered custom prints from Ichigo Print.</p>
+        <p>Kind words from collectors, artists, streamers, and shops who ordered from Ichigo Print.</p>
       </div>
 
       <div class="filters" id="testiFilters">
@@ -850,6 +931,7 @@
         <button class="chip" data-filter="acrylic" onclick="setTestiFilter('acrylic')">Acrylic</button>
         <button class="chip" data-filter="stickers" onclick="setTestiFilter('stickers')">Stickers</button>
         <button class="chip" data-filter="pins" onclick="setTestiFilter('pins')">Button Pins</button>
+        <button class="chip" data-filter="chibi" onclick="setTestiFilter('chibi')">Chibi Commish</button>
       </div>
 
       <div class="grid-3" id="testimoniGrid"></div>
@@ -857,7 +939,7 @@
       <div class="card mt-3" style="max-width: 640px;">
         <h3 style="margin-bottom: 0.35rem;">Leave a Testimoni</h3>
         <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 1rem;">
-          Received your order? Share your feedback below.
+          Received your prints or chibi commission? Share your feedback below.
         </p>
         <form id="testimoniForm" class="form-grid">
           <div class="field">
@@ -865,16 +947,17 @@
             <input id="testiName" type="text" placeholder="e.g. Mochi (@mochi.draws)" required />
           </div>
           <div class="field">
-            <label for="testiCategory">Item Ordered</label>
+            <label for="testiCategory">Item / Commission Ordered</label>
             <select id="testiCategory">
               <option value="acrylic">Acrylic</option>
               <option value="stickers">Stickers</option>
               <option value="pins">Button Pins</option>
+              <option value="chibi">Chibi Commish</option>
             </select>
           </div>
           <div class="field full">
             <label for="testiMessage">Your Review</label>
-            <textarea id="testiMessage" placeholder="Tell us about print quality, packaging, or turnaround..." required></textarea>
+            <textarea id="testiMessage" placeholder="Tell us about expressions, print quality, packaging, or turnaround..." required></textarea>
           </div>
           <div class="field full">
             <button type="submit" class="btn btn-primary">Post Testimoni</button>
@@ -887,9 +970,12 @@
     <!-- 4. ORDER PAGE -->
     <section id="page-order" class="page">
       <div class="section-head">
-        <div class="eyebrow">🎀 Custom Order Form</div>
+        <div class="eyebrow">🎀 Custom Order &amp; Commission Form</div>
         <h2>Order Form &amp; Estimator</h2>
-        <p>Configure your custom acrylic, sticker, or button pin order and generate a clean order note.</p>
+        <p>
+          Configure your custom acrylic, sticker, button pin, or close-up chibi emote commission, or chat directly via
+          <a href="https://wa.me/6281383005037" target="_blank" rel="noopener noreferrer" style="color: var(--sage-700); font-weight: 700; text-decoration: underline;">WhatsApp (+6281383005037)</a>.
+        </p>
       </div>
 
       <div id="closedNotice" class="card" style="display: none; border-color: var(--pink-300); background: var(--pink-100); margin-bottom: 1.5rem;">
@@ -907,17 +993,17 @@
           </div>
 
           <div class="field">
-            <label for="buyerContact">Instagram or WhatsApp</label>
+            <label for="buyerContact">Instagram, Threads, TikTok, or WhatsApp</label>
             <input id="buyerContact" type="text" placeholder="@username or +62..." required />
           </div>
 
           <div class="field">
-            <label for="orderItemSelect">Product</label>
+            <label for="orderItemSelect">Product / Commission</label>
             <select id="orderItemSelect" onchange="updateOrderEstimate()"></select>
           </div>
 
           <div class="field">
-            <label for="orderFinish">Finish / Hardware Style</label>
+            <label for="orderFinish">Finish / Hardware Style (Prints)</label>
             <select id="orderFinish" onchange="updateOrderEstimate()">
               <option value="Glossy Standard">Glossy Standard</option>
               <option value="Sparkle / Glitter">Sparkle / Glitter (+$0.40/pc)</option>
@@ -926,13 +1012,14 @@
           </div>
 
           <div class="field">
-            <label for="orderQty">Quantity (pcs)</label>
-            <input id="orderQty" type="number" min="1" max="2000" value="10" oninput="updateOrderEstimate()" required />
+            <label id="orderQtyLabel" for="orderQty">Quantity (pcs)</label>
+            <input id="orderQty" type="number" min="1" max="2000" value="1" oninput="updateOrderEstimate()" required />
           </div>
 
           <div class="field">
-            <label for="orderShipping">Fulfillment</label>
+            <label for="orderShipping">Delivery / Fulfillment</label>
             <select id="orderShipping" onchange="updateOrderEstimate()">
+              <option value="Digital PNG Delivery">Digital PNG Delivery (Chibi Commish)</option>
               <option value="Standard Shipping">Standard Shipping</option>
               <option value="Tracked / Express">Tracked / Express</option>
               <option value="Local Pickup / Meetup">Local Pickup / Meetup</option>
@@ -940,18 +1027,21 @@
           </div>
 
           <div class="field full">
-            <label for="artworkLink">Artwork Link / File Notes</label>
-            <input id="artworkLink" type="text" placeholder="Google Drive / Dropbox link or 300 DPI PNG notes" />
+            <label for="artworkLink">Reference / Artwork Link or Notes</label>
+            <input id="artworkLink" type="text" placeholder="Character ref link for chibi close-up, or 300 DPI PNG/PSD link for prints" />
           </div>
 
           <div class="field full">
-            <label for="orderNotes">Special Requests (cut border, charm color, event date)</label>
-            <textarea id="orderNotes" placeholder="Share any extra details for your order..."></textarea>
+            <label for="orderNotes">Expressions (Close-Up Only), Cut Border, or Event Date</label>
+            <textarea id="orderNotes" placeholder="For chibi close-ups, list desired facial expressions (happy, dizzy, shocked, etc.). Remember: close-up only!"></textarea>
           </div>
 
           <div class="field full btn-row">
             <button type="submit" class="btn btn-primary">Generate Order Summary</button>
             <button type="button" class="btn btn-secondary" onclick="copyOrderSummary()">Copy Summary</button>
+            <a id="waOrderBtn" class="btn btn-outline" href="https://wa.me/6281383005037" target="_blank" rel="noopener noreferrer">
+              💬 Send via WhatsApp
+            </a>
           </div>
         </form>
 
@@ -964,12 +1054,12 @@
             <strong id="sumItem">—</strong>
           </div>
           <div class="summary-row">
-            <span>Finish</span>
+            <span>Finish / Framing</span>
             <span id="sumFinish">—</span>
           </div>
           <div class="summary-row">
             <span>Quantity</span>
-            <span id="sumQty">10 pcs</span>
+            <span id="sumQty">1 pc</span>
           </div>
           <div class="summary-row">
             <span>Unit Price</span>
@@ -985,8 +1075,8 @@
             <span id="sumTotal">$0.00</span>
           </div>
 
-          <p style="font-size: 0.78rem; color: var(--muted); margin-top: 0.65rem;">
-            *10+ pcs gets 5% off; 25+ pcs gets 12% off. Shipping &amp; custom cut setup are confirmed upon review.
+          <p id="estimateNote" style="font-size: 0.78rem; color: var(--muted); margin-top: 0.65rem;">
+            *Chibi commissions are close-up only (min. 1 emote; 6-emote set available). Physical print bulk discounts: 10+ pcs 5% off, 25+ pcs 12% off.
           </p>
 
           <textarea id="orderOutput" class="summary-output" readonly placeholder="Your formatted order summary will appear here after clicking Generate Order Summary..."></textarea>
@@ -1099,12 +1189,16 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong>Ichigo Print</strong> • Custom Acrylic, Stickers &amp; Button Pins
+        <strong>Ichigo Print</strong> • Acrylic, Stickers, Button Pins &amp; Close-Up Chibi Commissions
       </div>
-      <div>
-        <button class="nav-btn" style="padding: 0.25rem 0.6rem; font-size: 0.82rem;" onclick="navigateTo('order')">Order</button>
-        <button class="nav-btn" style="padding: 0.25rem 0.6rem; font-size: 0.82rem;" onclick="navigateTo('pricelist')">Pricelist</button>
-        <button class="nav-btn" style="padding: 0.25rem 0.6rem; font-size: 0.82rem;" onclick="navigateTo('testimoni')">Testimoni</button>
+      <div class="footer-links">
+        <a class="footer-social" href="https://wa.me/6281383005037" target="_blank" rel="noopener noreferrer">WhatsApp: +6281383005037</a>
+        <span>•</span>
+        <a class="footer-social" href="https://www.instagram.com/ichigo.print/" target="_blank" rel="noopener noreferrer">IG: @ichigo.print</a>
+        <span>•</span>
+        <a class="footer-social" href="https://www.threads.net/@ichigo.print" target="_blank" rel="noopener noreferrer">Threads: @ichigo.print</a>
+        <span>•</span>
+        <a class="footer-social" href="https://www.tiktok.com/@ichigo.print" target="_blank" rel="noopener noreferrer">TikTok: @ichigo.print</a>
         <button
           class="secret-trigger"
           title="Studio Admin"
@@ -1116,8 +1210,9 @@
   </footer>
 
   <script>
-    const STORAGE_KEY = "ichigo_print_state_v1";
+    const STORAGE_KEY = "ichigo_print_state_v3";
     const ADMIN_PASSCODE = "ichigo2026";
+    const WHATSAPP_NUMBER = "6281383005037";
 
     const DEFAULT_STATE = {
       ordersOpen: true,
@@ -1166,6 +1261,20 @@
           category: "pins",
           price: 2.2,
           spec: "Great visibility for ita bags, jackets & event merch"
+        },
+        {
+          id: "chibi-closeup-single",
+          name: "Chibi Emote Commission — Close-Up Only (1 Emote)",
+          category: "chibi",
+          price: 5.0,
+          spec: "Close-up face & collar framing only; custom expression & transparent PNG"
+        },
+        {
+          id: "chibi-closeup-set6",
+          name: "Chibi Emote Pack — Close-Up Only (Set of 6)",
+          category: "chibi",
+          price: 27.0,
+          spec: "6 close-up expression emotes per set; ideal for chat emotes, icons & charms"
         }
       ],
       testimonials: [
@@ -1189,6 +1298,13 @@
           category: "pins",
           rating: "★★★★★",
           text: "Ordered button pins for a convention weekend—fast communication, accurate sizing, and great finish."
+        },
+        {
+          id: "rev-4",
+          author: "Yuzu (@yuzustreams)",
+          category: "chibi",
+          rating: "★★★★★",
+          text: "The close-up chibi emotes captured every expression so adorably! Super clean lines and vibrant pastel colors."
         }
       ],
       orders: []
@@ -1251,7 +1367,7 @@
 
       if (state.ordersOpen) {
         bar.classList.remove("closed");
-        text.textContent = "Orders Open — Custom Acrylic, Stickers & Button Pins";
+        text.textContent = "Orders Open — Acrylic, Stickers, Button Pins & Chibi Commissions";
         closedNotice.style.display = "none";
       } else {
         bar.classList.add("closed");
@@ -1284,7 +1400,7 @@
             <div>
               <div class="price-top">
                 <div>
-                  <span class="tag-pill ${item.category === "stickers" ? "sage" : ""}">${escapeHtml(item.category.toUpperCase())}</span>
+                  <span class="tag-pill ${item.category === "stickers" || item.category === "chibi" ? "sage" : ""}">${escapeHtml(item.category.toUpperCase())}</span>
                   <h3>${escapeHtml(item.name)}</h3>
                 </div>
                 <div class="price-amount">${formatMoney(item.price)}</div>
@@ -1298,7 +1414,7 @@
                 style="width: 100%; padding: 0.55rem 0.9rem; font-size: 0.85rem;"
                 onclick="selectItemForOrder('${escapeHtml(item.id)}')"
               >
-                Order This Item
+                ${item.category === "chibi" ? "Commission This" : "Order This Item"}
               </button>
             </div>
           </article>
@@ -1375,7 +1491,7 @@
       const select = document.getElementById("orderItemSelect");
       const current = select.value;
       select.innerHTML = state.prices
-        .map((p) => `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)} (${formatMoney(p.price)}/pc)</option>`)
+        .map((p) => `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)} (${formatMoney(p.price)})</option>`)
         .join("");
       if (current && state.prices.some((p) => p.id === current)) {
         select.value = current;
@@ -1383,13 +1499,15 @@
       updateOrderEstimate();
     }
 
-    function getFinishAddon(finishText) {
+    function getFinishAddon(finishText, isChibi) {
+      if (isChibi) return 0;
       if (finishText.includes("+$0.40")) return 0.4;
       if (finishText.includes("+$0.50")) return 0.5;
       return 0;
     }
 
-    function getBulkDiscountRate(qty) {
+    function getBulkDiscountRate(qty, isChibi) {
+      if (isChibi) return 0;
       if (qty >= 25) return 0.12;
       if (qty >= 10) return 0.05;
       return 0;
@@ -1397,24 +1515,39 @@
 
     function computeEstimate() {
       const item = state.prices.find((p) => p.id === document.getElementById("orderItemSelect").value) || state.prices[0];
-      const finish = document.getElementById("orderFinish").value;
+      const isChibi = item?.category === "chibi";
+      const finishSelect = document.getElementById("orderFinish");
+      finishSelect.disabled = isChibi;
+
+      const finish = isChibi ? "Close-Up Only (Digital PNG)" : finishSelect.value;
       const qty = Math.max(1, parseInt(document.getElementById("orderQty").value || "1", 10));
-      const unitPrice = Number(item.price) + getFinishAddon(finish);
-      const discountRate = getBulkDiscountRate(qty);
+      const unitPrice = Number(item.price) + getFinishAddon(finish, isChibi);
+      const discountRate = getBulkDiscountRate(qty, isChibi);
       const rawTotal = unitPrice * qty;
       const total = rawTotal * (1 - discountRate);
 
-      return { item, finish, qty, unitPrice, discountRate, total };
+      return { item, isChibi, finish, qty, unitPrice, discountRate, total };
+    }
+
+    function syncWhatsAppLink(text) {
+      const waBtn = document.getElementById("waOrderBtn");
+      const message = text && text.trim() ? text.trim() : "Hi Ichigo Print! I would like to place an order/commission.";
+      waBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     }
 
     function updateOrderEstimate() {
-      const { item, finish, qty, unitPrice, discountRate, total } = computeEstimate();
+      const { item, isChibi, finish, qty, unitPrice, discountRate, total } = computeEstimate();
+      const unitLabel = isChibi ? (item.id.includes("set6") ? "set" : "emote") : "pcs";
+      document.getElementById("orderQtyLabel").textContent = isChibi ? "Quantity (emotes / sets)" : "Quantity (pcs)";
       document.getElementById("sumItem").textContent = item ? item.name : "—";
       document.getElementById("sumFinish").textContent = finish;
-      document.getElementById("sumQty").textContent = `${qty} pcs`;
+      document.getElementById("sumQty").textContent = `${qty} ${unitLabel}`;
       document.getElementById("sumUnit").textContent = formatMoney(unitPrice);
       document.getElementById("sumDiscount").textContent = `${Math.round(discountRate * 100)}%`;
       document.getElementById("sumTotal").textContent = formatMoney(total);
+
+      const currentOutput = document.getElementById("orderOutput").value.trim();
+      syncWhatsAppLink(currentOutput);
     }
 
     document.getElementById("orderForm").addEventListener("submit", (e) => {
@@ -1424,28 +1557,30 @@
       const shipping = document.getElementById("orderShipping").value;
       const artwork = document.getElementById("artworkLink").value.trim() || "Will send via chat";
       const notes = document.getElementById("orderNotes").value.trim() || "None";
-      const { item, finish, qty, total } = computeEstimate();
+      const { item, isChibi, finish, qty, total } = computeEstimate();
+      const unitLabel = isChibi ? (item.id.includes("set6") ? "set(s)" : "emote(s)") : "pcs";
 
       const summaryText = [
-        "🍓 ICHIGO PRINT — CUSTOM ORDER SUMMARY",
+        isChibi ? "🍓 ICHIGO PRINT — CHIBI CLOSE-UP COMMISSION" : "🍓 ICHIGO PRINT — CUSTOM ORDER SUMMARY",
         `Name: ${buyerName}`,
         `Contact: ${buyerContact}`,
         `Item: ${item.name}`,
-        `Finish: ${finish}`,
-        `Quantity: ${qty} pcs`,
+        `Finish / Framing: ${finish}`,
+        `Quantity: ${qty} ${unitLabel}`,
         `Estimated Subtotal: ${formatMoney(total)}`,
         `Fulfillment: ${shipping}`,
-        `Artwork: ${artwork}`,
-        `Notes: ${notes}`
+        `Reference / Artwork: ${artwork}`,
+        `Expressions / Notes: ${notes}`
       ].join("\n");
 
       document.getElementById("orderOutput").value = summaryText;
+      syncWhatsAppLink(summaryText);
 
       state.orders.unshift({
         id: "ord-" + Date.now(),
         buyerName,
         buyerContact,
-        itemSummary: `${item.name} (${qty} pcs)`,
+        itemSummary: `${item.name} (${qty} ${unitLabel})`,
         total: formatMoney(total),
         summaryText
       });
@@ -1461,8 +1596,9 @@
       const output = document.getElementById("orderOutput");
       if (!output.value.trim()) {
         const { item, finish, qty, total } = computeEstimate();
-        output.value = `🍓 ICHIGO PRINT ORDER\nItem: ${item.name}\nFinish: ${finish}\nQuantity: ${qty} pcs\nEstimated Subtotal: ${formatMoney(total)}`;
+        output.value = `🍓 ICHIGO PRINT ORDER\nItem: ${item.name}\nFinish / Framing: ${finish}\nQuantity: ${qty}\nEstimated Subtotal: ${formatMoney(total)}`;
       }
+      syncWhatsAppLink(output.value);
       output.select();
       navigator.clipboard?.writeText(output.value).catch(() => {});
     }
@@ -1538,6 +1674,7 @@
                 <option value="acrylic" ${p.category === "acrylic" ? "selected" : ""}>acrylic</option>
                 <option value="stickers" ${p.category === "stickers" ? "selected" : ""}>stickers</option>
                 <option value="pins" ${p.category === "pins" ? "selected" : ""}>pins</option>
+                <option value="chibi" ${p.category === "chibi" ? "selected" : ""}>chibi</option>
               </select>
             </td>
             <td><input type="number" step="0.1" min="0" id="p-price-${idx}" value="${Number(p.price)}" style="width: 90px;" /></td>
